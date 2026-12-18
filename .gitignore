@@ -1,0 +1,17 @@
+node_modules/
+npm-debug.log*
+
+.env
+.env.*
+!.env.example
+
+firebase-service-account*.json
+*.pem
+
+uploads/*
+!uploads/.gitkeep
+
+coverage/
+*.log
+.DS_Store
+Thumbs.db
